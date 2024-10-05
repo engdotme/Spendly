@@ -34,6 +34,9 @@ namespace expense_transactions.Data.Migrations.TransactionContextMigrations
                     b.Property<string>("Date")
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("userID")
+                        .HasColumnType("TEXT");
+
                     b.HasKey("Id");
 
                     b.ToTable("Transactions", (string)null);
